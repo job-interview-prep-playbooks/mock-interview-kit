@@ -1,0 +1,4 @@
+.DS_Store
+LOCAL_PROMPT.md
+__pycache__/
+.venv/

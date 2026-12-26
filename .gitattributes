@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.ico binary
+docs/** linguist-documentation=true
+data/*.csv linguist-generated=true
+data/*.json linguist-generated=true

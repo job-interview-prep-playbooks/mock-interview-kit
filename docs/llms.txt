@@ -1,0 +1,72 @@
+# Mock Interview Kit (job-interview-prep-playbooks/mock-interview-kit)
+
+> Open-source job interview preparation playbooks, STAR behavioral answer worksheets, browser JD-to-questions checklist tool, and a standard-library Python CLI. Companion prep resource for https://interviewquestioncoach.com.
+
+## Interactive Tools & Templates
+
+- [Mock Interview Kit Web Hub](https://job-interview-prep-playbooks.github.io/mock-interview-kit/): Browser job-description parser, 90-second STAR split timer, and directory of 35 live playbooks (210 total clusters in roadmap).
+- [JD-to-Questions Checklist Generator](https://job-interview-prep-playbooks.github.io/mock-interview-kit/jd-checklist-generator.html): Paste any job posting to extract probable behavioral and situational prompts.
+- [JD-to-Questions Markdown Worksheet](https://github.com/job-interview-prep-playbooks/mock-interview-kit/blob/main/templates/jd-to-questions-worksheet.md): Printable mapping table for job postings.
+- [6-Story STAR Bank Template](https://github.com/job-interview-prep-playbooks/mock-interview-kit/blob/main/templates/star-story-bank.md): Six adaptable story slots covering 80% of behavioral prompts.
+- [Python CLI Checklist Generator (`jd_prep_checklist.py`)](https://github.com/job-interview-prep-playbooks/mock-interview-kit/blob/main/templates/jd_prep_checklist.py): Zero-dependency CLI tool (`python3 templates/jd_prep_checklist.py vacancy.txt`).
+
+## Mock Practice
+
+- [Mock Interview Questions & Practice](https://job-interview-prep-playbooks.github.io/mock-interview-kit/mock-practice/mock-interview.html): Practical playbook for mock interview questions.
+
+## Interview Stages & Formats
+
+- [Behavioral Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/behavioral.html): Practical playbook for behavioral interview questions.
+- [STAR Method Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/star-method.html): Practical playbook for star method interview questions.
+- [Leadership Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/leadership.html): Practical playbook for leadership interview questions.
+- [How to Prepare for a Job Interview](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/how-to-prepare.html): Practical playbook for job interview tips.
+- [Questions to Ask the Interviewer](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/questions-to-ask-the-interviewer.html): Practical playbook for questions to ask in an interview.
+- [What to Wear to a Job Interview](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/what-to-wear.html): Practical playbook for what to wear to a job interview.
+- [Phone Screen & Phone Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/phone-interview.html): Practical playbook for phone interview questions.
+- [Job Interview Follow-Up Email Templates](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/follow-up-email.html): Practical playbook for how to follow up on a job interview.
+- [One-Way & Live Video Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/video-interview.html): Practical playbook for hirevue interview questions.
+- [Thank-You Email After an Interview](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/thank-you-email.html): Practical playbook for thank you email for job interview.
+- [Signs a Job Interview Went Well](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/signs-an-interview-went-well.html): Practical playbook for signs you will get the job after interview.
+- [Second-Round Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/second-interview.html): Practical playbook for second interview questions.
+- [Exit & Stay Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/exit-interview.html): Practical playbook for exit interview questions.
+- [Internship Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/internship-interview.html): Practical playbook for internship interview questions.
+- [Situational & Scenario Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/situational.html): Practical playbook for situational interview questions.
+- [First Job & Teen Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/first-job-interview.html): Practical playbook for questions teenagers should ask in a job interview.
+
+## Core Answer Guides
+
+- [Greatest Weakness Interview Answers](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/weaknesses.html): Practical playbook for weakness interview question answers for students.
+- [How to Answer Tell Me About Yourself](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/tell-me-about-yourself.html): Practical playbook for how to answer tell me about yourself in an interview.
+- [Greatest Strength Interview Answers](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/strengths.html): Practical playbook for strengths for job interview.
+- [Conflict Resolution Interview Answers](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/conflict-resolution.html): Practical playbook for how do u handle conflict interview question.
+- [Handling Stress & Pressure Interview Answers](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/working-under-pressure.html): Practical playbook for how do you handle stress interview question.
+
+## Role Playbooks
+
+- [Nurse / nursing Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/nurse.html): Practical playbook for nursing interview questions.
+- [Manager Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/manager.html): Practical playbook for management related interview questions.
+- [Teacher Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/teacher.html): Practical playbook for teacher interview questions.
+- [Accountant Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/accountant.html): Practical playbook for accounting questions to ask in an interview.
+- [Supervisor Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/supervisor.html): Practical playbook for supervisor interview questions.
+- [Customer service Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/customer-service.html): Practical playbook for customer service interview questions.
+- [Sales representative Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/sales.html): Practical playbook for sales interview questions.
+- [Project manager Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/project-manager.html): Practical playbook for project manager interview questions.
+- [Marketing Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/marketing.html): Practical playbook for marketing interview questions.
+- [Human resources Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/human-resources.html): Practical playbook for human resources interview questions.
+
+## Employer Guides
+
+- [Amazon Job Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/companies/amazon.html): Practical playbook for amazon delivery driver job interview questions.
+
+## Admissions & Programs
+
+- [College admissions Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/admissions/college.html): Practical playbook for college interview questions.
+- [Medical school Admissions Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/admissions/medical-school.html): Practical playbook for med school interview questions.
+
+## Live Rehearsal by Job Description
+
+- Interactive mock interview simulator: https://interviewquestioncoach.com/tools/mock-interview/
+- Behavioral interview questions bank: https://interviewquestioncoach.com/interview-questions/behavioral/
+- STAR method interview guide: https://interviewquestioncoach.com/interview-guides/star-method/
+- Greatest weakness answer examples: https://interviewquestioncoach.com/interview-answers/weaknesses/
+- Leadership interview questions bank: https://interviewquestioncoach.com/interview-questions/leadership/

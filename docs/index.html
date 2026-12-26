@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mock Interview Kit: Job Interview Playbooks, STAR Timer &amp; Vacancy Prep</title>
+  <meta name="description" content="Mock interview preparation kit: interactive job-description question generator, 90-second STAR split timer, behavioral answer rubrics, and role/employer playbooks." />
+  <meta name="google-site-verification" content="HqgfQrEQATXaycciOAu8GzuJP8BSRHtaR1JrgBtnApU" />
+  <link rel="canonical" href="https://job-interview-prep-playbooks.github.io/mock-interview-kit/" />
+  <link rel="icon" type="image/png" href="assets/favicon-32.png" />
+  <meta name="theme-color" content="#1e3a8a" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mock Interview Kit: Job Interview Playbooks, STAR Timer &amp; Vacancy Prep" />
+  <meta property="og:description" content="Mock interview preparation kit: interactive job-description question generator, 90-second STAR split timer, behavioral answer rubrics, and role/employer playbooks." />
+  <meta property="og:url" content="https://job-interview-prep-playbooks.github.io/mock-interview-kit/" />
+  <meta property="og:image" content="https://job-interview-prep-playbooks.github.io/mock-interview-kit/assets/og-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mock Interview Kit: Job Interview Playbooks, STAR Timer &amp; Vacancy Prep" />
+  <meta name="twitter:description" content="Mock interview preparation kit: interactive job-description question generator, 90-second STAR split timer, behavioral answer rubrics, and role/employer playbooks." />
+  <meta name="twitter:image" content="https://job-interview-prep-playbooks.github.io/mock-interview-kit/assets/og-preview.png" />
+  <link rel="stylesheet" href="assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Mock Interview Kit", "applicationCategory": "EducationalApplication", "operatingSystem": "Web, macOS, Windows, Linux", "offers": {"@type": "Offer", "price": "0.00", "priceCurrency": "USD"}, "url": "https://job-interview-prep-playbooks.github.io/mock-interview-kit/", "description": "Mock interview preparation kit: interactive job-description question generator, 90-second STAR split timer, behavioral answer rubrics, and role/employer playbooks."}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are two effective ways to practice for a job interview?", "acceptedAnswer": {"@type": "Answer", "text": "Pair a 20-minute recorded solo drill (answering five prompts pulled from your job description under a 90-second timer without restarting) with an interactive round using a partner or a job-description mock simulator that asks unscripted follow-up probes."}}, {"@type": "Question", "name": "How many STAR stories do I need before a behavioral interview?", "acceptedAnswer": {"@type": "Answer", "text": "Six adaptable stories cover roughly 80% of behavioral questions: ownership under time pressure, friction with a person, mistake and recovery, fixing a slow workflow, coaching or leading others, and a signature win matching the target vacancy."}}, {"@type": "Question", "name": "Can I generate a custom checklist offline from a saved job description?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Run python3 templates/jd_prep_checklist.py vacancy.txt -o my-prep-plan.md from the open-source GitHub repository with zero external dependencies."}}]}</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="site-brand" href="index.html">
+      <span class="brand-mark">MIK</span>
+      <span>Mock Interview Kit</span>
+    </a>
+    <nav class="topnav" aria-label="Primary navigation">
+      <a href="jd-checklist-generator.html">JD Checklist Tool</a>
+      <a href="stages/index.html">Stages</a>
+      <a href="answers/index.html">Answers</a>
+      <a href="roles/index.html">Roles</a>
+      <a href="companies/index.html">Employers</a>
+      <a href="admissions/index.html">Admissions</a>
+      <a class="nav-cta" href="https://interviewquestioncoach.com/tools/mock-interview/" rel="noopener">Live Mock Simulator</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+<section class="hero">
+  <span class="eyebrow">Open-Source Job Interview Playbooks &amp; STAR Prep Kit</span>
+  <h1>Rehearse Spoken Answers for the Exact Job You Applied For</h1>
+  <p class="lead">Reading sample answers in silence builds recognition, yet live interviews test recall under follow-up questions. Use our interactive vacancy parser, six-story STAR worksheets, and 35 published playbooks (expanding across 210 non-tech role, stage, admissions, and employer clusters) to practice out loud.</p>
+  <div class="btn-row">
+    <a class="btn-primary" href="#jd-tool">Parse Your Job Description</a>
+    <a class="btn-secondary" href="https://interviewquestioncoach.com/tools/mock-interview/" rel="noopener">Run Live Mock Interview</a>
+    <a class="btn-secondary" href="https://github.com/job-interview-prep-playbooks/mock-interview-kit" rel="noopener">GitHub Repository &amp; Python CLI</a>
+  </div>
+</section>
+
+
+<section class="tool-card" id="jd-tool">
+  <div class="tool-header">
+    <div>
+      <span class="eyebrow">Interactive Vacancy Parser &amp; 90s Split Timer</span>
+      <h2>Turn Any Job Description into a Spoken Rehearsal Checklist</h2>
+      <p class="muted">Paste the responsibilities from a job posting (or load a sample vacancy) to extract probable behavioral questions, map six STAR stories, and practice under a 90-second split clock.</p>
+    </div>
+  </div>
+  <div class="preset-bar">
+    <span>Load sample posting:</span>
+    <button type="button" class="chip-btn" data-preset="nurse">Registered Nurse (Med-Surg)</button>
+    <button type="button" class="chip-btn" data-preset="retail">Store Shift Supervisor</button>
+    <button type="button" class="chip-btn" data-preset="accountant">Staff Accountant</button>
+    <button type="button" class="chip-btn" data-preset="support">Customer Support Specialist</button>
+  </div>
+  <div class="tool-grid">
+    <div class="tool-input-col">
+      <label class="field-label" for="jd-role-input">Target job title</label>
+      <input id="jd-role-input" class="text-input" type="text" value="Clinic Operations Supervisor" />
+      <label class="field-label" for="jd-text-input">Paste job description responsibilities &amp; qualifications</label>
+      <textarea id="jd-text-input" class="area-input" rows="8">- Supervise 8 front-desk coordinators in a fast-paced outpatient clinic.
+- De-escalate patient scheduling and billing complaints while following HIPAA privacy rules.
+- Reconcile daily co-pay batches with strict attention to detail and accuracy.
+- Coordinate shift handoffs with nursing leads and onboard new hires.</textarea>
+      <div class="btn-row">
+        <button type="button" class="btn-primary" id="jd-build-btn">Build My Prep Checklist</button>
+        <button type="button" class="btn-secondary" id="jd-download-btn">Download .md Plan</button>
+      </div>
+    </div>
+    <div class="tool-output-col">
+      <div class="timer-box">
+        <div class="timer-top">
+          <div>
+            <div class="timer-readout" id="star-clock">01:30</div>
+            <div class="timer-beat" id="star-beat">Ready: Situation (first 15s)</div>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn-primary" id="timer-toggle-btn">Start 90s Drill</button>
+            <button type="button" class="btn-secondary" id="timer-reset-btn">Reset</button>
+          </div>
+        </div>
+        <div class="beat-bar">
+          <span>0-15s Situation</span>
+          <span>15-25s Task</span>
+          <span>25-70s Action ("I")</span>
+          <span>70-90s Result (#)</span>
+        </div>
+      </div>
+      <div id="jd-checklist-output" class="checklist-panel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+<script>
+(function() {
+  var PRESETS = {
+    nurse: {
+      role: "Registered Nurse - Acute Med-Surg Unit",
+      text: "- Deliver bedside care for 4 to 5 acute post-op patients per 12-hour shift.\n- Communicate patient status changes clearly using SBAR during shift handoffs.\n- Calm anxious patients and family members during delayed discharges.\n- Maintain strict medication administration accuracy and HIPAA compliance."
+    },
+    retail: {
+      role: "Retail Store Shift Supervisor",
+      text: "- Lead a floor crew of 6 to 10 associates during fast-paced weekend rushes.\n- De-escalate customer return complaints and keep checkout wait times low.\n- Reconcile closing cash drawers and inventory cycle counts accurately.\n- Coach new hires on POS procedures and coordinate freight unloading."
+    },
+    accountant: {
+      role: "Staff Accountant - Multi-Location Operations",
+      text: "- Prepare month-end journal entries and bank reconciliations under tight deadlines.\n- Audit vendor invoices for accuracy, policy compliance, and cost-center coding.\n- Collaborate across regional branch managers to resolve expense variances.\n- Support external audit requests and improve recurring close checklists."
+    },
+    support: {
+      role: "Customer Service & Billing Specialist",
+      text: "- Handle 55+ inbound customer calls daily in a high-volume service queue.\n- Resolve billing disputes and explain policy boundaries calmly to upset callers.\n- Document account updates accurately and escalate recurring product bugs.\n- Partner with fulfillment teams on delayed shipment handoffs."
+    }
+  };
+
+  var RULES = [
+    {
+      label: "Leadership, coaching & supervision",
+      keys: ["lead", "supervis", "manage", "coach", "mentor", "onboard", "hire", "train", "crew"],
+      q: "Tell me about coaching a teammate whose quality slipped, or guiding a group through an unpopular schedule change."
+    },
+    {
+      label: "Customer, patient, or client de-escalation",
+      keys: ["patient", "customer", "client", "guest", "caller", "de-escalat", "complaint", "service", "family"],
+      q: "Describe calming an upset customer, patient, or caller when policy prevented giving them what they demanded."
+    },
+    {
+      label: "Prioritization in fast-paced peaks",
+      keys: ["fast-paced", "deadline", "rush", "high-volume", "urgent", "competing", "shift", "12-hour"],
+      q: "Walk me through a day when three urgent priorities collided. What did you delay and who did you notify?"
+    },
+    {
+      label: "Accuracy, safety & compliance",
+      keys: ["accura", "detail", "hipaa", "complian", "reconcil", "audit", "cash", "medication", "policy"],
+      q: "Tell me about an error you caught or made in records, billing, or operations, and the safeguard you added afterward."
+    },
+    {
+      label: "Cross-team handoffs & collaboration",
+      keys: ["handoff", "collaborat", "coordinat", "partner", "branch", "sbar", "escalat"],
+      q: "Give an example of fixing a recurring handoff breakdown with another shift or department."
+    }
+  ];
+
+  var roleEl = document.getElementById("jd-role-input");
+  var textEl = document.getElementById("jd-text-input");
+  var outEl = document.getElementById("jd-checklist-output");
+  var lastMd = "";
+
+  function buildChecklist() {
+    var role = (roleEl.value || "Target Role").trim();
+    var raw = textEl.value || "";
+    var low = raw.toLowerCase();
+    var hits = [];
+    RULES.forEach(function(r) {
+      var m = r.keys.filter(function(k) { return low.indexOf(k) !== -1; });
+      if (m.length) hits.push({ rule: r, count: m.length });
+    });
+    if (!hits.length) hits.push({ rule: RULES[1], count: 1 }, { rule: RULES[2], count: 1 });
+    hits.sort(function(a, b) { return b.count - a.count; });
+
+    var htmlOut = "<h3>Tailored prompts for " + role.replace(/[<>&]/g, "") + "</h3><ul class='check-list'>";
+    var mdLines = ["# Prep Checklist: " + role, "", "## High-Probability Prompts"];
+    hits.forEach(function(h) {
+      htmlOut += "<li><label><input type='checkbox' /> <span><strong>" + h.rule.label + ":</strong> " + h.rule.q + "</span></label></li>";
+      mdLines.push("- [ ] (" + h.rule.label + ") " + h.rule.q);
+    });
+    htmlOut += "<li><label><input type='checkbox' /> <span><strong>Role fit:</strong> Walk me through your background and why this specific opening caught your eye.</span></label></li>";
+    htmlOut += "<li><label><input type='checkbox' /> <span><strong>Self-management:</strong> What workflow habit have you worked to improve, and what safeguard keeps it on track?</span></label></li>";
+    htmlOut += "</ul><p class='tool-foot'>Ready to test your answers out loud? <a href='https://interviewquestioncoach.com/tools/mock-interview/' rel='noopener'>Run a live follow-up session on Interview Question Coach</a>.</p>";
+    mdLines.push("- [ ] Walk me through your background and why this opening caught your eye.");
+    mdLines.push("- [ ] What workflow habit have you worked to improve, and what safeguard keeps it on track?");
+    mdLines.push("", "Practice with follow-up probes: https://interviewquestioncoach.com/tools/mock-interview/");
+    lastMd = mdLines.join("\n");
+    outEl.innerHTML = htmlOut;
+  }
+
+  document.querySelectorAll("[data-preset]").forEach(function(btn) {
+    btn.addEventListener("click", function() {
+      var p = PRESETS[btn.getAttribute("data-preset")];
+      if (p) {
+        roleEl.value = p.role;
+        textEl.value = p.text;
+        buildChecklist();
+      }
+    });
+  });
+
+  document.getElementById("jd-build-btn").addEventListener("click", buildChecklist);
+  document.getElementById("jd-download-btn").addEventListener("click", function() {
+    if (!lastMd) buildChecklist();
+    var blob = new Blob([lastMd], { type: "text/markdown;charset=utf-8" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "interview-prep-checklist.md";
+    a.click();
+  });
+
+  var totalSec = 90;
+  var leftSec = 90;
+  var timerId = null;
+  var clockEl = document.getElementById("star-clock");
+  var beatEl = document.getElementById("star-beat");
+  var toggleBtn = document.getElementById("timer-toggle-btn");
+
+  function renderClock() {
+    var m = Math.floor(leftSec / 60);
+    var s = leftSec % 60;
+    clockEl.textContent = (m < 10 ? "0" + m : m) + ":" + (s < 10 ? "0" + s : s);
+    var elapsed = totalSec - leftSec;
+    if (leftSec === 0) beatEl.textContent = "Time up (90s): land your Result sentence cleanly.";
+    else if (elapsed < 15) beatEl.textContent = "0-15s Situation: name setting + stakes in 2 sentences.";
+    else if (elapsed < 25) beatEl.textContent = "15-25s Task: state your exact target or responsibility.";
+    else if (elapsed < 70) beatEl.textContent = "25-70s Action: walk through 2-3 'I' decisions.";
+    else beatEl.textContent = "70-90s Result: cite the metric, outcome, or lasting fix.";
+  }
+
+  toggleBtn.addEventListener("click", function() {
+    if (timerId) {
+      clearInterval(timerId);
+      timerId = null;
+      toggleBtn.textContent = "Resume Drill";
+      return;
+    }
+    if (leftSec === 0) leftSec = totalSec;
+    toggleBtn.textContent = "Pause";
+    timerId = setInterval(function() {
+      leftSec = Math.max(0, leftSec - 1);
+      renderClock();
+      if (leftSec === 0) {
+        clearInterval(timerId);
+        timerId = null;
+        toggleBtn.textContent = "Restart 90s";
+      }
+    }, 1000);
+  });
+
+  document.getElementById("timer-reset-btn").addEventListener("click", function() {
+    if (timerId) clearInterval(timerId);
+    timerId = null;
+    leftSec = totalSec;
+    toggleBtn.textContent = "Start 90s Drill";
+    renderClock();
+  });
+
+  buildChecklist();
+})();
+</script>
+
+
+<section class="section-block">
+  <h2>Compare four ways to rehearse before interview day</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Practice format</th>
+          <th>Setup time</th>
+          <th>Best use case</th>
+          <th>Feedback on rambling</th>
+          <th>Where to start</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Browser JD worksheet + 90s split timer</td>
+          <td>2 min</td>
+          <td>Turning a job ad into 6-8 probable behavioral prompts right before a screen</td>
+          <td>Visual split clock flags setups passing 25 seconds</td>
+          <td><a href="jd-checklist-generator.html">JD Checklist Tool</a></td>
+        </tr>
+        <tr>
+          <td>Interactive web mock interview simulator</td>
+          <td>2 min</td>
+          <td>Spoken or typed rehearsal tailored to your job description with unscripted follow-ups</td>
+          <td>Immediate scoring on structure, metrics, and length</td>
+          <td><a href="https://interviewquestioncoach.com/tools/mock-interview/" rel="noopener">Interview Question Coach</a></td>
+        </tr>
+        <tr>
+          <td>Offline Python CLI + phone voice memo</td>
+          <td>5 min</td>
+          <td>Saving a Markdown prep checklist from a local <code>.txt</code> posting and recording audio</td>
+          <td>Self-grading with our 12-point scorecard</td>
+          <td><a href="mock-practice/mock-interview.html">Mock Practice Playbook</a></td>
+        </tr>
+        <tr>
+          <td>Live drill with a friend or mentor</td>
+          <td>30 min</td>
+          <td>Practicing eye contact, pacing, and two-layer "why did you choose that?" probes</td>
+          <td>Partner interrupts whenever you hide behind "we"</td>
+          <td><a href="stages/star-method.html">STAR Method Playbook</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section-block" id="playbooks">
+  <h2>Published interview playbooks (35 live guides)</h2>
+  <div class="dir-grid">
+    <div class="dir-box"><div class="dir-box-head"><h3>Mock Practice (1)</h3></div><p class="muted">Structured solo drills, scorecards, and spoken practice routines before live hiring rounds.</p><ul class="dir-links"><li><a href="mock-practice/mock-interview.html">Mock Interview Questions &amp; Practice</a></li></ul></div><div class="dir-box"><div class="dir-box-head"><h3>Interview Stages &amp; Formats (16)</h3><a class="sec-more" href="stages/index.html">Browse section</a></div><p class="muted">Preparation plans for phone screens, one-way video prompts, behavioral loops, STAR timing, second rounds, and follow-up notes.</p><ul class="dir-links"><li><a href="stages/behavioral.html">Behavioral Interview Questions</a></li><li><a href="stages/star-method.html">STAR Method Interview Questions</a></li><li><a href="stages/leadership.html">Leadership Interview Questions</a></li><li><a href="stages/how-to-prepare.html">How to Prepare for a Job Interview</a></li><li><a href="stages/questions-to-ask-the-interviewer.html">Questions to Ask the Interviewer</a></li><li><a href="stages/what-to-wear.html">What to Wear to a Job Interview</a></li><li><a href="stages/phone-interview.html">Phone Screen &amp; Phone Interview Questions</a></li><li><a href="stages/follow-up-email.html">Job Interview Follow-Up Email Templates</a></li><li><a href="stages/video-interview.html">One-Way &amp; Live Video Interview Questions</a></li><li><a href="stages/thank-you-email.html">Thank-You Email After an Interview</a></li><li><a href="stages/signs-an-interview-went-well.html">Signs a Job Interview Went Well</a></li><li><a href="stages/second-interview.html">Second-Round Interview Questions</a></li><li><a href="stages/exit-interview.html">Exit &amp; Stay Interview Questions</a></li><li><a href="stages/internship-interview.html">Internship Interview Questions</a></li><li><a href="stages/situational.html">Situational &amp; Scenario Interview Questions</a></li><li><a href="stages/first-job-interview.html">First Job &amp; Teen Interview Questions</a></li></ul></div><div class="dir-box"><div class="dir-box-head"><h3>Core Answer Guides (5)</h3><a class="sec-more" href="answers/index.html">Browse section</a></div><p class="muted">Clear, non-scripted structures for weaknesses, strengths, self-introductions, conflict stories, salary expectations, and job transitions.</p><ul class="dir-links"><li><a href="answers/weaknesses.html">Greatest Weakness Interview Answers</a></li><li><a href="answers/tell-me-about-yourself.html">How to Answer Tell Me About Yourself</a></li><li><a href="answers/strengths.html">Greatest Strength Interview Answers</a></li><li><a href="answers/conflict-resolution.html">Conflict Resolution Interview Answers</a></li><li><a href="answers/working-under-pressure.html">Handling Stress &amp; Pressure Interview Answers</a></li></ul></div><div class="dir-box"><div class="dir-box-head"><h3>Role Playbooks (10)</h3><a class="sec-more" href="roles/index.html">Browse section</a></div><p class="muted">Tailored prompts, mistake-to-rewrite rubrics, and sample STAR angles across healthcare, education, accounting, retail, operations, and management.</p><ul class="dir-links"><li><a href="roles/nurse.html">Nurse / nursing Interview Questions</a></li><li><a href="roles/manager.html">Manager Interview Questions</a></li><li><a href="roles/teacher.html">Teacher Interview Questions</a></li><li><a href="roles/accountant.html">Accountant Interview Questions</a></li><li><a href="roles/supervisor.html">Supervisor Interview Questions</a></li><li><a href="roles/customer-service.html">Customer service Interview Questions</a></li><li><a href="roles/sales.html">Sales representative Interview Questions</a></li><li><a href="roles/project-manager.html">Project manager Interview Questions</a></li><li><a href="roles/marketing.html">Marketing Interview Questions</a></li><li><a href="roles/human-resources.html">Human resources Interview Questions</a></li></ul></div><div class="dir-box"><div class="dir-box-head"><h3>Employer Guides (1)</h3><a class="sec-more" href="companies/index.html">Browse section</a></div><p class="muted">Hiring screen formats, workplace scenarios, and behavioral expectations at high-volume retail, logistics, hospitality, healthcare, and finance employers.</p><ul class="dir-links"><li><a href="companies/amazon.html">Amazon Job Interview Questions</a></li></ul></div><div class="dir-box"><div class="dir-box-head"><h3>Admissions &amp; Programs (2)</h3><a class="sec-more" href="admissions/index.html">Browse section</a></div><p class="muted">Panel and MMI preparation for college, medical school, residency, nursing, pharmacy, dental, and graduate admissions interviews.</p><ul class="dir-links"><li><a href="admissions/college.html">College admissions Interview Questions</a></li><li><a href="admissions/medical-school.html">Medical school Admissions Interview Questions</a></li></ul></div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <strong>Mock Interview Kit</strong> by <a href="https://github.com/job-interview-prep-playbooks/mock-interview-kit" rel="noopener">job-interview-prep-playbooks/mock-interview-kit</a>.
+      Open-source STAR worksheets, Python JD parser, and job interview playbooks (MIT License).
+    </div>
+    <div class="footer-links">
+      <a href="jd-checklist-generator.html">Vacancy Worksheet</a>
+      <a href="llms.txt">llms.txt</a>
+      <a href="sitemap.xml">Sitemap</a>
+      <a href="https://interviewquestioncoach.com/tools/mock-interview/" rel="noopener">Interview Question Coach</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
