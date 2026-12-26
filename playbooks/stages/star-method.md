@@ -15,17 +15,17 @@ Keep a two-minute ceiling on every STAR response and divide your speaking time e
 
 1. Situation (15% / ~15 seconds): Company or school setting, your role, and the unusual constraint. Stop there. The interviewer does not need your former employer's org chart.
 2. Task (10% / ~10 seconds): The concrete target, deadline, or risk you were responsible for solving.
-3. Action (55% / ~60 seconds): Two or three distinct steps you took, told in chronological order ("First I audited... Next I met with... Finally I updated...").
+3. Action (55% / ~60 seconds): Two or three distinct steps you took, told in chronological order ("First I audited, next I met with, finally I updated").
 4. Result (20% / ~25 seconds): What happened in numbers, client feedback, safety records, or saved hours, plus one sentence on what stuck afterward.
 
 ### Common STAR mistakes and how to reframe them
 
 | Common STAR mistake | Weak phrasing | Reframed STAR phrasing |
 | --- | --- | --- |
-| Bloated Situation that eats a full minute | "So back in 2023 our clinic merged with two other practices, and our billing vendor changed twice, and everyone was frustrated because..." | "At our 12-provider urgent care clinic, a billing software switch left 340 patient claims unpaid past 60 days." |
+| Bloated Situation that eats a full minute | "Back in 2023 our clinic merged with two other practices, and our billing vendor changed twice, and everyone was frustrated." | "At our 12-provider urgent care clinic, a billing software switch left 340 patient claims unpaid past 60 days." |
 | Merging Situation and Task into vague duties | "My job was always to make sure customers were happy at the front counter." | "My task that weekend was clearing a two-hour rental car queue after three delayed flights landed at once." |
 | Listing "we" actions with no individual ownership | "We got together, brainstormed options, and worked hard to hit the deadline." | "I pulled the past 30 days of return logs, grouped defects by supplier, and called the top vendor to replace 120 damaged units." |
-| Stopping at the Action ("...and so I sent the report") | "I built the new onboarding checklist and shared it with the shift leads." | "I rolled out the checklist across three shifts; new-hire cash drawer errors dropped by half over the next 60 days." |
+| Stopping at the Action ("and so I sent the report") | "I built the new onboarding checklist and shared it with the shift leads." | "I rolled out the checklist across three shifts; new-hire cash drawer errors dropped by half over the next 60 days." |
 | No number available, so skipping Result entirely | "Everything worked out fine in the end." | "All 28 families renewed for the fall semester, and the director adopted my parent update sheet across four classrooms." |
 
 ## High-probability STAR method interview questions and sample angles

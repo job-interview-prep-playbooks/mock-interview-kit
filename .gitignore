@@ -2,3 +2,5 @@
 LOCAL_PROMPT.md
 __pycache__/
 .venv/
+.hallmark/
+docs/.hallmark/

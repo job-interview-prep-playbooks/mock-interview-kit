@@ -7,7 +7,7 @@ Silent reading tricks candidates into thinking they are ready. Looking at a list
 - Whether you answer the exact question asked in the first 15 seconds, before wandering into three years of job history.
 - How fast you recover when interrupted or asked a second-layer probe ("What did you say to the customer next?" or "Why did you pick that option?").
 - Specific ownership markers: clear "I" actions, concrete constraints, and verifiable outcomes instead of vague claims about being a hard worker.
-- Vocal pacing and composure under a clock, especially whether your stories finish inside two minutes without trailing off ("...so yeah, that's pretty much it").
+- Vocal pacing and composure under a clock, especially whether your stories finish inside two minutes without trailing off ("so yeah, that's pretty much it").
 
 ## Two proven ways to practice and self-scoring framework
 

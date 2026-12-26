@@ -10,11 +10,11 @@
 - [6-Story STAR Bank Template](https://github.com/job-interview-prep-playbooks/mock-interview-kit/blob/main/templates/star-story-bank.md): Six adaptable story slots covering 80% of behavioral prompts.
 - [Python CLI Checklist Generator (`jd_prep_checklist.py`)](https://github.com/job-interview-prep-playbooks/mock-interview-kit/blob/main/templates/jd_prep_checklist.py): Zero-dependency CLI tool (`python3 templates/jd_prep_checklist.py vacancy.txt`).
 
-## Mock Practice
+## Mock practice
 
 - [Mock Interview Questions & Practice](https://job-interview-prep-playbooks.github.io/mock-interview-kit/mock-practice/mock-interview.html): Practical playbook for mock interview questions.
 
-## Interview Stages & Formats
+## Stages
 
 - [Behavioral Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/behavioral.html): Practical playbook for behavioral interview questions.
 - [STAR Method Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/star-method.html): Practical playbook for star method interview questions.
@@ -33,7 +33,7 @@
 - [Situational & Scenario Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/situational.html): Practical playbook for situational interview questions.
 - [First Job & Teen Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/first-job-interview.html): Practical playbook for questions teenagers should ask in a job interview.
 
-## Core Answer Guides
+## Answers
 
 - [Greatest Weakness Interview Answers](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/weaknesses.html): Practical playbook for weakness interview question answers for students.
 - [How to Answer Tell Me About Yourself](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/tell-me-about-yourself.html): Practical playbook for how to answer tell me about yourself in an interview.
@@ -41,7 +41,7 @@
 - [Conflict Resolution Interview Answers](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/conflict-resolution.html): Practical playbook for how do u handle conflict interview question.
 - [Handling Stress & Pressure Interview Answers](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/working-under-pressure.html): Practical playbook for how do you handle stress interview question.
 
-## Role Playbooks
+## Roles
 
 - [Nurse / nursing Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/nurse.html): Practical playbook for nursing interview questions.
 - [Manager Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/manager.html): Practical playbook for management related interview questions.
@@ -54,11 +54,11 @@
 - [Marketing Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/marketing.html): Practical playbook for marketing interview questions.
 - [Human resources Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/human-resources.html): Practical playbook for human resources interview questions.
 
-## Employer Guides
+## Employers
 
 - [Amazon Job Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/companies/amazon.html): Practical playbook for amazon delivery driver job interview questions.
 
-## Admissions & Programs
+## Admissions
 
 - [College admissions Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/admissions/college.html): Practical playbook for college interview questions.
 - [Medical school Admissions Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/admissions/medical-school.html): Practical playbook for med school interview questions.

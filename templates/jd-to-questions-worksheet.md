@@ -18,7 +18,7 @@ Look closely at three signals:
 
 Match the wording in your job posting to the question patterns hiring teams ask most often:
 
-| Phrase in the job posting | What the team is worried about | Behavioral prompt ("Tell me about a time...") | Situational prompt ("What would you do if...") |
+| Phrase in the job posting | What the team is worried about | Behavioral prompt ("Tell me about a time") | Situational prompt ("What would you do if") |
 | --- | --- | --- | --- |
 | "Fast-paced environment" or "competing priorities" | Dropping urgent tasks or burning out during peak hours | Tell me about a shift or week when everything became urgent at once. How did you decide what to finish first? | Suppose two managers hand you urgent requests due at 3 p.m., and you only have bandwidth for one. What do you do? |
 | "Strong communication with clients / patients / families" | Escalations caused by confusing updates or defensive tone | Describe a situation where you had to explain an unwelcome policy or delay to an upset person. | If a long-time customer demands an exception you are not authorized to grant, how do you handle the conversation? |

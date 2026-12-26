@@ -1,6 +1,6 @@
 # Behavioral Interview Questions: Practical Playbook, Answer Frameworks & Prep Checklist
 
-Employers ask behavioral interview questions ("Tell me about a time when..." or "Give me an example of...") because hypothetical promises are cheap. Anyone can claim they stay calm with angry patients or double-check financial spreadsheets. Asking how you handled a past crunch forces concrete details onto the table: dates, trade-offs, exact words spoken, and measurable aftermath.
+Employers ask behavioral interview questions ("Tell me about a time when" or "Give me an example of") because hypothetical promises are cheap. Anyone can claim they stay calm with angry patients or double-check financial spreadsheets. Asking how you handled a past crunch forces concrete details onto the table: dates, trade-offs, exact words spoken, and measurable aftermath.
 
 ## What interviewers score in behavioral answers
 
@@ -25,7 +25,7 @@ Deliver your example in four beats: brief context (15 seconds), your concrete ob
 
 | Typical behavioral answer mistake | How to reframe it |
 | --- | --- |
-| Answering in generalizations ("Usually when a customer gets upset, I listen carefully...") | Anchor to one real Tuesday ("Last October, a commercial account holder threatened to cancel over a delayed shipment...") |
+| Answering in generalizations ("Usually when a customer gets upset, I listen carefully") | Anchor to one real Tuesday ("Last October, a commercial account holder threatened to cancel over a delayed shipment") |
 | Spending 90 seconds explaining department drama before taking action | Compress the backstory to two sentences and move straight to your first decision |
 | Hiding behind "we" for the entire story | State what the group needed, then switch to "I" for your exact tasks and conversations |
 | Picking a story with zero tension where everything went according to plan | Pick an example with a real constraint: short staffing, an angry stakeholder, or a tight deadline |
