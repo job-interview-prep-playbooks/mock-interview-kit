@@ -4,7 +4,7 @@
 
 ## Interactive Tools & Templates
 
-- [Mock Interview Kit Web Hub](https://job-interview-prep-playbooks.github.io/mock-interview-kit/): Browser job-description parser, 90-second STAR split timer, and directory of 35 live playbooks (210 total clusters in roadmap).
+- [Mock Interview Kit Web Hub](https://job-interview-prep-playbooks.github.io/mock-interview-kit/): Browser job-description parser, 90-second STAR split timer, and directory of 43 live playbooks (210 total clusters in roadmap).
 - [JD-to-Questions Checklist Generator](https://job-interview-prep-playbooks.github.io/mock-interview-kit/jd-checklist-generator.html): Paste any job posting to extract probable behavioral and situational prompts.
 - [JD-to-Questions Markdown Worksheet](https://github.com/job-interview-prep-playbooks/mock-interview-kit/blob/main/templates/jd-to-questions-worksheet.md): Printable mapping table for job postings.
 - [6-Story STAR Bank Template](https://github.com/job-interview-prep-playbooks/mock-interview-kit/blob/main/templates/star-story-bank.md): Six adaptable story slots covering 80% of behavioral prompts.
@@ -53,15 +53,23 @@
 - [Project manager Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/project-manager.html): Practical playbook for project manager interview questions.
 - [Marketing Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/marketing.html): Practical playbook for marketing interview questions.
 - [Human resources Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/human-resources.html): Practical playbook for human resources interview questions.
+- [Childcare worker Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/childcare.html): Practical playbook for nanny interview questions.
+- [Bookkeeper Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/bookkeeper.html): Practical playbook for bookkeeper interview questions.
+- [Administrative assistant Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/administrative-assistant.html): Practical playbook for administrative assistant interview questions.
+- [Police officer Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/police.html): Practical playbook for police interview questions.
+- [CNA (Certified Nursing Assistant) Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/cna.html): Practical playbook for cna interview questions.
 
 ## Employers
 
 - [Amazon Job Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/companies/amazon.html): Practical playbook for amazon delivery driver job interview questions.
+- [McDonald's Job Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/companies/mcdonalds.html): Practical playbook for mcdonalds interview questions.
+- [Starbucks Job Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/companies/starbucks.html): Practical playbook for starbucks interview questions.
 
 ## Admissions
 
 - [College admissions Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/admissions/college.html): Practical playbook for college interview questions.
 - [Medical school Admissions Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/admissions/medical-school.html): Practical playbook for med school interview questions.
+- [Medical residency Admissions Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/admissions/residency.html): Practical playbook for interview questions for residency programs.
 
 ## Live Rehearsal by Job Description
 
