@@ -4,7 +4,7 @@
 
 ## Interactive Tools & Templates
 
-- [Mock Interview Kit Web Hub](https://job-interview-prep-playbooks.github.io/mock-interview-kit/): Browser job-description parser, 90-second STAR split timer, and directory of 43 live playbooks (210 total clusters in roadmap).
+- [Mock Interview Kit Web Hub](https://job-interview-prep-playbooks.github.io/mock-interview-kit/): Browser job-description parser, 90-second STAR split timer, and directory of 51 live playbooks (210 total clusters in roadmap).
 - [JD-to-Questions Checklist Generator](https://job-interview-prep-playbooks.github.io/mock-interview-kit/jd-checklist-generator.html): Paste any job posting to extract probable behavioral and situational prompts.
 - [JD-to-Questions Markdown Worksheet](https://github.com/job-interview-prep-playbooks/mock-interview-kit/blob/main/templates/jd-to-questions-worksheet.md): Printable mapping table for job postings.
 - [6-Story STAR Bank Template](https://github.com/job-interview-prep-playbooks/mock-interview-kit/blob/main/templates/star-story-bank.md): Six adaptable story slots covering 80% of behavioral prompts.
@@ -32,6 +32,9 @@
 - [Internship Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/internship-interview.html): Practical playbook for internship interview questions.
 - [Situational & Scenario Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/situational.html): Practical playbook for situational interview questions.
 - [First Job & Teen Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/first-job-interview.html): Practical playbook for questions teenagers should ask in a job interview.
+- [How to Politely Decline a Job Interview](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/decline-an-interview.html): Practical playbook for how to decline a job interview.
+- [Respond To Interview Invitation Interview Playbook](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/respond-to-interview-invitation.html): Practical playbook for job interview schedule.
+- [Hr Interview Interview Playbook](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/hr-interview.html): Practical playbook for hr interview questions.
 
 ## Answers
 
@@ -40,6 +43,7 @@
 - [Greatest Strength Interview Answers](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/strengths.html): Practical playbook for strengths for job interview.
 - [Conflict Resolution Interview Answers](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/conflict-resolution.html): Practical playbook for how do u handle conflict interview question.
 - [Handling Stress & Pressure Interview Answers](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/working-under-pressure.html): Practical playbook for how do you handle stress interview question.
+- [Salary Expectations Interview Answers](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/salary-expectations.html): Practical playbook for how do you answer the salary question in an interview.
 
 ## Roles
 
@@ -58,12 +62,16 @@
 - [Administrative assistant Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/administrative-assistant.html): Practical playbook for administrative assistant interview questions.
 - [Police officer Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/police.html): Practical playbook for police interview questions.
 - [CNA (Certified Nursing Assistant) Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/cna.html): Practical playbook for cna interview questions.
+- [Teaching assistant Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/teaching-assistant.html): Practical playbook for paraprofessional interview answers.
+- [Business analyst Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/business-analyst.html): Practical playbook for business analyst interview questions.
+- [Recruiter Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/recruiter.html): Practical playbook for recruiter interview questions.
 
 ## Employers
 
 - [Amazon Job Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/companies/amazon.html): Practical playbook for amazon delivery driver job interview questions.
 - [McDonald's Job Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/companies/mcdonalds.html): Practical playbook for mcdonalds interview questions.
 - [Starbucks Job Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/companies/starbucks.html): Practical playbook for starbucks interview questions.
+- [Walmart Job Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/companies/walmart.html): Practical playbook for walmart interview questions.
 
 ## Admissions
 
