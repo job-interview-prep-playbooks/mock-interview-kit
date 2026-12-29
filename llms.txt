@@ -4,7 +4,7 @@
 
 ## Interactive Tools & Templates
 
-- [Mock Interview Kit Web Hub](https://job-interview-prep-playbooks.github.io/mock-interview-kit/): Browser job-description parser, 90-second STAR split timer, and directory of 51 live playbooks (210 total clusters in roadmap).
+- [Mock Interview Kit Web Hub](https://job-interview-prep-playbooks.github.io/mock-interview-kit/): Browser job-description parser, 90-second STAR split timer, and directory of 59 live playbooks (210 total clusters in roadmap).
 - [JD-to-Questions Checklist Generator](https://job-interview-prep-playbooks.github.io/mock-interview-kit/jd-checklist-generator.html): Paste any job posting to extract probable behavioral and situational prompts.
 - [JD-to-Questions Markdown Worksheet](https://github.com/job-interview-prep-playbooks/mock-interview-kit/blob/main/templates/jd-to-questions-worksheet.md): Printable mapping table for job postings.
 - [6-Story STAR Bank Template](https://github.com/job-interview-prep-playbooks/mock-interview-kit/blob/main/templates/star-story-bank.md): Six adaptable story slots covering 80% of behavioral prompts.
@@ -65,6 +65,12 @@
 - [Teaching assistant Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/teaching-assistant.html): Practical playbook for paraprofessional interview answers.
 - [Business analyst Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/business-analyst.html): Practical playbook for business analyst interview questions.
 - [Recruiter Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/recruiter.html): Practical playbook for recruiter interview questions.
+- [Caregiver Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/caregiver.html): Practical playbook for aged care carer interview answers.
+- [Receptionist Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/receptionist.html): Practical playbook for receptionist interview questions.
+- [Bank teller Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/bank-teller.html): Practical playbook for bank teller interview questions.
+- [Retail associate Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/retail-associate.html): Practical playbook for retail interview questions.
+- [Call center Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/call-center.html): Practical playbook for call center interview questions.
+- [Medical assistant Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/medical-assistant.html): Practical playbook for medical assistant interview questions.
 
 ## Employers
 
@@ -72,6 +78,8 @@
 - [McDonald's Job Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/companies/mcdonalds.html): Practical playbook for mcdonalds interview questions.
 - [Starbucks Job Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/companies/starbucks.html): Practical playbook for starbucks interview questions.
 - [Walmart Job Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/companies/walmart.html): Practical playbook for walmart interview questions.
+- [Chick-fil-A Job Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/companies/chick-fil-a.html): Practical playbook for chick fil a interview questions.
+- [Target Job Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/companies/target.html): Practical playbook for target interview questions.
 
 ## Admissions
 
