@@ -4,7 +4,7 @@
 
 ## Interactive Tools & Templates
 
-- [Mock Interview Kit Web Hub](https://job-interview-prep-playbooks.github.io/mock-interview-kit/): Browser job-description parser, 90-second STAR split timer, and directory of 59 live playbooks (210 total clusters in roadmap).
+- [Mock Interview Kit Web Hub](https://job-interview-prep-playbooks.github.io/mock-interview-kit/): Browser job-description parser, 90-second STAR split timer, and directory of 67 live playbooks (210 total clusters in roadmap).
 - [JD-to-Questions Checklist Generator](https://job-interview-prep-playbooks.github.io/mock-interview-kit/jd-checklist-generator.html): Paste any job posting to extract probable behavioral and situational prompts.
 - [JD-to-Questions Markdown Worksheet](https://github.com/job-interview-prep-playbooks/mock-interview-kit/blob/main/templates/jd-to-questions-worksheet.md): Printable mapping table for job postings.
 - [6-Story STAR Bank Template](https://github.com/job-interview-prep-playbooks/mock-interview-kit/blob/main/templates/star-story-bank.md): Six adaptable story slots covering 80% of behavioral prompts.
@@ -44,6 +44,7 @@
 - [Conflict Resolution Interview Answers](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/conflict-resolution.html): Practical playbook for how do u handle conflict interview question.
 - [Handling Stress & Pressure Interview Answers](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/working-under-pressure.html): Practical playbook for how do you handle stress interview question.
 - [Salary Expectations Interview Answers](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/salary-expectations.html): Practical playbook for how do you answer the salary question in an interview.
+- [Why Do You Want to Work Here Answers](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/why-do-you-want-to-work-here.html): Practical playbook for why do you want to work here interview question.
 
 ## Roles
 
@@ -71,6 +72,12 @@
 - [Retail associate Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/retail-associate.html): Practical playbook for retail interview questions.
 - [Call center Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/call-center.html): Practical playbook for call center interview questions.
 - [Medical assistant Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/medical-assistant.html): Practical playbook for medical assistant interview questions.
+- [Restaurant server Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/server.html): Practical playbook for food server interview questions and answers.
+- [Security guard Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/security-guard.html): Practical playbook for security officer interview questions.
+- [Flight attendant Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/flight-attendant.html): Practical playbook for flight attendant interview questions.
+- [Cashier Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/cashier.html): Practical playbook for bank cashier interview questions.
+- [Consultant Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/consultant.html): Practical playbook for consulting interview questions.
+- [Housekeeping Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/housekeeping.html): Practical playbook for housekeeping interview questions.
 
 ## Employers
 
@@ -80,6 +87,7 @@
 - [Walmart Job Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/companies/walmart.html): Practical playbook for walmart interview questions.
 - [Chick-fil-A Job Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/companies/chick-fil-a.html): Practical playbook for chick fil a interview questions.
 - [Target Job Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/companies/target.html): Practical playbook for target interview questions.
+- [Chipotle Job Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/companies/chipotle.html): Practical playbook for chipotle interview questions.
 
 ## Admissions
 
