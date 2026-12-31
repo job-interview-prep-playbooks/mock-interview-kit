@@ -4,7 +4,7 @@
 
 ## Interactive Tools & Templates
 
-- [Mock Interview Kit Web Hub](https://job-interview-prep-playbooks.github.io/mock-interview-kit/): Browser job-description parser, 90-second STAR split timer, and directory of 67 live playbooks (210 total clusters in roadmap).
+- [Mock Interview Kit Web Hub](https://job-interview-prep-playbooks.github.io/mock-interview-kit/): Browser job-description parser, 90-second STAR split timer, and directory of 75 live playbooks (210 total clusters in roadmap).
 - [JD-to-Questions Checklist Generator](https://job-interview-prep-playbooks.github.io/mock-interview-kit/jd-checklist-generator.html): Paste any job posting to extract probable behavioral and situational prompts.
 - [JD-to-Questions Markdown Worksheet](https://github.com/job-interview-prep-playbooks/mock-interview-kit/blob/main/templates/jd-to-questions-worksheet.md): Printable mapping table for job postings.
 - [6-Story STAR Bank Template](https://github.com/job-interview-prep-playbooks/mock-interview-kit/blob/main/templates/star-story-bank.md): Six adaptable story slots covering 80% of behavioral prompts.
@@ -35,6 +35,7 @@
 - [How to Politely Decline a Job Interview](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/decline-an-interview.html): Practical playbook for how to decline a job interview.
 - [Respond To Interview Invitation Interview Playbook](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/respond-to-interview-invitation.html): Practical playbook for job interview schedule.
 - [Hr Interview Interview Playbook](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/hr-interview.html): Practical playbook for hr interview questions.
+- [Final-Round Executive & Hiring Manager Prompts](https://job-interview-prep-playbooks.github.io/mock-interview-kit/stages/final-interview.html): Practical playbook for final interview questions.
 
 ## Answers
 
@@ -45,6 +46,8 @@
 - [Handling Stress & Pressure Interview Answers](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/working-under-pressure.html): Practical playbook for how do you handle stress interview question.
 - [Salary Expectations Interview Answers](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/salary-expectations.html): Practical playbook for how do you answer the salary question in an interview.
 - [Why Do You Want to Work Here Answers](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/why-do-you-want-to-work-here.html): Practical playbook for why do you want to work here interview question.
+- [Why Are You Leaving Your Job Interview Answer Guide](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/why-are-you-leaving-your-job.html): Practical playbook for interview why did you leave your last job.
+- [Career Goals Interview Answer Guide](https://job-interview-prep-playbooks.github.io/mock-interview-kit/answers/career-goals.html): Practical playbook for where do you see yourself in 5 years interview question.
 
 ## Roles
 
@@ -78,6 +81,11 @@
 - [Cashier Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/cashier.html): Practical playbook for bank cashier interview questions.
 - [Consultant Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/consultant.html): Practical playbook for consulting interview questions.
 - [Housekeeping Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/housekeeping.html): Practical playbook for housekeeping interview questions.
+- [School principal Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/school-principal.html): Practical playbook for assistant principal interview questions.
+- [Accounts payable Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/accounts-payable.html): Practical playbook for accounts payable interview questions.
+- [Cybersecurity analyst Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/security-analyst.html): Practical playbook for valon information security analyst interview questions.
+- [Warehouse worker Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/warehouse.html): Practical playbook for answering interview questions warehouse supervisor.
+- [Teamwork Interview Questions](https://job-interview-prep-playbooks.github.io/mock-interview-kit/roles/teamwork.html): Practical playbook for teamwork interview questions.
 
 ## Employers
 
